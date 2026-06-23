@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+    background:#000;
+}
+
+/* القائمة الرئيسية */
+#menu{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    background:#111;
+    z-index:1000;
+}
+
+#menu h1{
+    color:white;
+    font-size:50px;
+}
+
+#startBtn{
+    padding:15px 40px;
+    font-size:22px;
+    cursor:pointer;
+    border:none;
+    border-radius:10px;
+}
+
+/* واجهة اللاعب */
+#hud{
+    position:absolute;
+    top:10px;
+    left:10px;
+    z-index:500;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+#healthBox,
+#ammoBox,
+#killsBox{
+    background:rgba(0,0,0,.6);
+    padding:10px 15px;
+    border-radius:10px;
+    min-width:170px;
+    font-size:20px;
+}
+
+/* شاشات النهاية */
+#winScreen,
+#loseScreen{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    z-index:2000;
+}
+
+#winScreen{
+    background:rgba(0,120,0,.9);
+}
+
+#loseScreen{
+    background:rgba(120,0,0,.9);
+}
+
+#winScreen h1,
+#loseScreen h1{
+    color:white;
+    font-size:60px;
+}
+
+#winScreen button,
+#loseScreen button{
+    padding:15px 35px;
+    font-size:22px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.hidden{
+    display:none !important;
+}
+
+canvas{
+    display:block;
+}

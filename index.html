@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arab Battle Royale</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.166.1/build/three.module.js"
+      }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- شاشة البداية -->
+    <div id="menu">
+        <h1>Arab Battle Royale</h1>
+
+        <button id="startBtn">
+            بدء اللعبة
+        </button>
+    </div>
+
+    <!-- واجهة اللاعب -->
+    <div id="hud">
+
+        <div id="healthBox">
+            ❤️ الحياة:
+            <span id="health">100</span>
+        </div>
+
+        <div id="ammoBox">
+            🔫 الذخيرة:
+            <span id="ammo">30</span>
+        </div>
+
+        <div id="killsBox">
+            🎯 القتلات:
+            <span id="kills">0</span>
+        </div>
+
+    </div>
+
+    <!-- شاشة الفوز -->
+    <div id="winScreen" class="hidden">
+        <h1>فوز</h1>
+
+        <button onclick="location.reload()">
+            إعادة اللعب
+        </button>
+    </div>
+
+    <!-- شاشة الخسارة -->
+    <div id="loseScreen" class="hidden">
+        <h1>خسارة</h1>
+
+        <button onclick="location.reload()">
+            إعادة اللعب
+        </button>
+    </div>
+
+    <!-- ملفات اللعبة -->
+    <script type="module" src="game.js"></script>
+
+</body>
+</html>
